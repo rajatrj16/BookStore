@@ -1,6 +1,7 @@
 # Spring Boot Project deployed with Jenkins pipeline on OpenShift 
 Deploy Spring Boot Project with Jenkins CICD pipeline on OpenShift
 
+
 ## Introduction
 
 On every pipeline execution, the code goes through the following steps:
@@ -13,6 +14,7 @@ On every pipeline execution, the code goes through the following steps:
 6. The staged image is deployed in a fresh new container in the **bookstore_stage** project
 
 The following diagram shows the steps included in the deployment pipeline:
+
 
 ![](src/main/resources/pipeline.png)
 
