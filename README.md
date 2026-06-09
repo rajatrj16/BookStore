@@ -3,6 +3,7 @@ Deploy Spring Boot Project with Jenkins CICD pipeline on OpenShift
 
 ## Introduction
 
+
 On every pipeline execution, the code goes through the following steps:
 
 1. Code is cloned from **Github** or Gogs, built, tested and analyzed for bugs and bad patterns
